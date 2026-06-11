@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_anniversary_reminder_root"
+        name="Anniversary Reminder"
+        sequence="25"/>
+
+    <menuitem id="menu_anniversary_reminder_anniversaries"
+        name="Anniversaries"
+        parent="menu_anniversary_reminder_root"
+        action="action_anniversary_reminder"
+        sequence="10"/>
+</odoo>
